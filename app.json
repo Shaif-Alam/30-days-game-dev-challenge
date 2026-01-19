@@ -1,60 +1,19 @@
 {
   "expo": {
-    "name": "Flashlight App",
-    "slug": "flashlight-app",
-    "version": "1.0.0",
-    "orientation": "portrait",
+    "name": "Tic Tac Toe",
+    "slug": "tic-tac-toe-arena",
     "icon": "./assets/images/icon.png",
-    "scheme": "flashlightapp",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-
-    "ios": {
-      "supportsTablet": true
-    },
 
     "android": {
-      "package": "com.saifalam012.flashlightapp",
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false,
+      "package": "com.saifalam012.tictactoe",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
-        "backgroundColor": "#ffffff",
-        "monochromeImage": "./assets/images/icon.png"
+        "backgroundColor": "#78ff"
       }
     },
 
     "web": {
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
-    },
-
-    "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#000000",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
-        }
-      ]
-    ],
-
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    },
-
-    "extra": {
-      "router": {},
-      "eas": {
-        "projectId": "c413747c-426f-44d7-8bfd-f8eda5b657f9"
-      }
+      "favicon": "./assets/images/icon.png"
     }
   }
 }
